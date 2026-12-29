@@ -1,36 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Mahrus Ali">
     <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
     <meta name="keywords" content="My ToDo List, Task Manager, My Task, My Goals">
- <link rel="stylesheet" href="./stylesheets/style.css">
- 
+    <link rel="stylesheet" href="./stylesheets/style.css">
+    <link rel="stylesheet" href="./Stylesheets/responsive.css">
+
     <title>My Daily Tasks</title>
 
 </head>
+
 <body>
     <main class="container">
 
         <h1>Mi Tasks</h1>
         <form class="task-form">
-            <input
-                type="text"
-                name="task"
-                placeholder="Enter Task Title"
-                aria-label="Task title"
-                required
-            >
+            <input type="text" name="task" placeholder="Enter Task Title" aria-label="Task title" required>
 
-            <input
-                type="date"
-                name="due-date"
-                aria-label="Due date"
-                required
-            >
+            <input type="date" name="due-date" aria-label="Due date" required>
 
             <select name="priority" aria-label="Priority">
                 <option value="low">Low</option>
@@ -44,8 +35,7 @@
         </form>
 
         <div class="filters">
-            <button type="button"
-                    class="filter-btn selected">
+            <button type="button" class="filter-btn selected">
                 All
             </button>
 
@@ -60,9 +50,7 @@
 
         <ul class="task-list">
             <li class="task-item">
-                <input type="checkbox"
-                       id="task1"
-                       class="task-checkbox">
+                <input type="checkbox" id="task1" class="task-checkbox">
 
                 <label for="task1" class="task-title">
                     Fajar Player
@@ -85,9 +73,7 @@
             </li>
 
             <li class="task-item">
-                <input type="checkbox"
-                       id="task2"
-                       class="task-checkbox">
+                <input type="checkbox" id="task2" class="task-checkbox">
 
                 <label for="task2" class="task-title">
                     Walk 2 KM
@@ -110,10 +96,7 @@
             </li>
 
             <li class="task-item">
-                <input type="checkbox"
-                       id="task3"
-                       class="task-checkbox"
-                       checked>
+                <input type="checkbox" id="task3" class="task-checkbox" checked>
 
                 <label for="task3" class="task-title">
                     Read 6 Pages of any Self-Help Book
@@ -136,9 +119,7 @@
             </li>
 
             <li class="task-item">
-                <input type="checkbox"
-                       id="task4"
-                       class="task-checkbox">
+                <input type="checkbox" id="task4" class="task-checkbox">
 
                 <label for="task4" class="task-title">
                     Meeting About 7R
@@ -161,10 +142,7 @@
             </li>
 
             <li class="task-item">
-                <input type="checkbox"
-                       id="task5"
-                       class="task-checkbox"
-                       checked>
+                <input type="checkbox" id="task5" class="task-checkbox" checked>
 
                 <label for="task5" class="task-title">
                     Visit Zoo
@@ -190,4 +168,5 @@
 
     </main>
 </body>
+
 </html>
