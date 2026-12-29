@@ -1,0 +1,38 @@
+ /* Responsive design */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                margin: 10px auto;
+                padding: 15px;
+            }
+
+            .task-form {
+                flex-direction: column;
+            }
+
+            .task-form input,
+            .task-form select,
+            .add-btn {
+                width: 100%;
+            }
+
+            .task-item {
+                flex-wrap: wrap;
+            }
+
+            .task-title {
+                flex: 1 1 calc(100% - 35px);
+            }
+
+            .priority {
+                margin-left: 30px;
+            }
+
+            .actions {
+                margin-left: auto;
+            }
+        }
+    
