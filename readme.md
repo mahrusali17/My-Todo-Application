@@ -1,6 +1,6 @@
 # My Daily Tasks
 
-A clean, single-page, responsive Todo application built with semantic **HTML5** and **vanilla CSS**—no external frameworks or build tools required.
+A clean, single-page, responsive Todo application built with semantic **HTML5** and **vanilla CSS** - no external frameworks or build tools required.
 
 ## Features
 
@@ -24,6 +24,9 @@ A clean, single-page, responsive Todo application built with semantic **HTML5** 
 
 ```text
 .
-├── index.html   # Complete single-page Todo application (HTML + CSS)
+├── Stylesheets/
+|   ├── responsive.css
+|   ├── style.css
+├── index.html   # Complete single-page Todo application
 └── README.md    # Project documentation
 ```
